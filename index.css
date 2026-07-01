@@ -765,3 +765,43 @@ footer.footer-delgado h2 {
     text-transform: uppercase;
     letter-spacing: 1px;
 }
+
+/* Contenedor que alinea las dos tarjetas una al lado de la otra */
+.autoridades-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px; /* Espacio de separación entre el director y subdirector */
+    flex-wrap: wrap; /* Si la pantalla es pequeña (celular), se pondrán uno abajo del otro automáticamente */
+    margin-top: 30px;
+}
+
+/* Estilo para cada tarjeta individual */
+.dir-card {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 15px;
+    max-width: 320px; /* Limita el ancho de la tarjeta */
+}
+
+/* Control estricto del tamaño de las imágenes para que queden idénticas */
+.testi-txt img {
+    width: 280px;         /* Ancho de la foto */
+    height: 280px;        /* Alto idéntico para forzar el encuadre cuadrado */
+    object-fit: cover;    /* Evita que la foto del subdirector se distorsione o se estire */
+    border: 2px solid #333333; /* Opcional: añade el borde negro sutil que se ve en tu captura */
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+/* Estilos de los textos debajo de las fotos */
+.dir-info h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 5px;
+}
+
+.dir-info p {
+    font-size: 15px;
+    color: #666666;
+}
